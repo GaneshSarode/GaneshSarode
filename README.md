@@ -14,6 +14,7 @@
 - 🛠️ Building **full-stack & multi-agent AI apps** end to end
 - 🌱 Sharpening **DSA** and **system design fundamentals**
 - 💬 Ask me about **Next.js, Supabase, Firebase, or AI agents**
+- 🌐 Portfolio: **[ganeshsarode.tech](https://ganeshsarode.tech)**
 - 📫 Reach me at **[ganeshsarode3015@gmail.com](mailto:ganeshsarode3015@gmail.com)**
 - ⚡ Fun fact: I learn fastest by **shipping real products**, not watching tutorials
 
