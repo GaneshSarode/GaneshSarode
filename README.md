@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=slice&color=0:22d3ee,35:ec4899,68:e11d48,100:0d1117&height=240&text=Ganesh%20Sarode&fontSize=70&fontColor=facc15&fontAlignY=52&section=header" width="100%" alt="Ganesh Sarode" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:042f2e,35:059669,70:06b6d4,100:0d1117&height=210&section=header&text=Ganesh%20Sarode&fontSize=76&fontColor=ecfdf5&fontAlignY=48&animation=fadeIn" width="100%" alt="Ganesh Sarode" />
 </p>
 
 <img align="right" width="360" src="https://media.giphy.com/media/NUBp5KcV0PJBe/giphy.gif" alt="Walter White — Say my name" />
@@ -7,7 +7,7 @@
 ### Full-Stack & AI Builder | VJTI Mumbai
 
 <p>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=38BDF8&vCenter=true&width=430&lines=Building+full-stack+%2B+AI+products;Next.js+%7C+TypeScript+%7C+Supabase+%7C+Firebase;Shipping+live+products%2C+not+just+tutorials" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=10B981&vCenter=true&width=430&lines=Building+full-stack+%2B+AI+products;Next.js+%7C+TypeScript+%7C+Supabase+%7C+Firebase;Shipping+live+products%2C+not+just+tutorials" alt="Typing SVG" />
 </p>
 
 - 🎓 3rd-year **B.Tech EXTC** (Data Science) @ **VJTI Mumbai** ('28)
@@ -173,12 +173,12 @@
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api?username=GaneshSarode&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=22d3ee&icon_color=ec4899&text_color=e6edf3&ring_color=facc15" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GaneshSarode&layout=compact&exclude_repo=ai-bug-triage-assistant&hide_border=true&bg_color=0d1117&title_color=22d3ee&text_color=e6edf3" alt="Top Languages" />
+  <img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api?username=GaneshSarode&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=10b981&icon_color=06b6d4&text_color=e6edf3&ring_color=10b981" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GaneshSarode&layout=compact&exclude_repo=ai-bug-triage-assistant&hide_border=true&bg_color=0d1117&title_color=10b981&text_color=e6edf3" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=GaneshSarode&hide_border=true&background=0d1117&ring=22d3ee&fire=facc15&currStreakLabel=ec4899&sideLabels=22d3ee&currStreakNum=e6edf3&sideNums=e6edf3&dates=94a3b8" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=GaneshSarode&hide_border=true&background=0d1117&ring=10b981&fire=06b6d4&currStreakLabel=10b981&sideLabels=06b6d4&currStreakNum=e6edf3&sideNums=e6edf3&dates=94a3b8" alt="GitHub Streak" />
 </p>
 
 <details>
@@ -220,5 +220,5 @@ No AI Coding Activity Tracked This Week
 ---
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=GaneshSarode&label=Profile%20views&color=ec4899&style=flat" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=GaneshSarode&label=Profile%20views&color=059669&style=flat" alt="Profile views" />
 </p>
