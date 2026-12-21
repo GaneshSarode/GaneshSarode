@@ -1,101 +1,189 @@
-<h1 align="center">Hi, I'm Ganesh Sarode 👋</h1>
-<h3 align="center">Full-Stack Developer & ML/AI Builder | EXTC + Data Science @ VJTI Mumbai</h3>
-
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=00FF9C&center=true&vCenter=true&width=600&lines=Building+full-stack+%2B+AI+products;Next.js+%7C+TypeScript+%7C+Supabase+%7C+Firebase;Shipping+real+projects%2C+not+just+tutorials" alt="Typing SVG" />
+  <img src="https://capsule-render.vercel.app/api?type=slice&color=0:22d3ee,35:ec4899,68:e11d48,100:0d1117&height=240&text=Ganesh%20Sarode&fontSize=70&fontColor=facc15&fontAlignY=52&section=header" width="100%" alt="Ganesh Sarode" />
 </p>
 
----
+<img align="right" width="360" src="https://media.giphy.com/media/NUBp5KcV0PJBe/giphy.gif" alt="Walter White — Say my name" />
 
-### 🚀 About Me
+### Full-Stack & AI Builder | VJTI Mumbai
 
-- 🎓 3rd-year **B.Tech, Electronics & Telecommunication Engineering** (Data Science minor) @ **VJTI Mumbai** — Class of 2028
-- 🛠️ I build **full-stack web apps and ML/AI-powered products**, end to end — frontend, backend, auth, databases, and deployment
-- 🤖 I use AI coding tools to move fast, and I go deep on every codebase I ship so I can defend every design decision in interviews
-- 🌱 Currently sharpening **DSA (LeetCode)** and going deeper into **system design fundamentals**
-- 💬 Ask me about **Next.js, Supabase/Firebase, multi-agent AI systems, or MHT-CET / college admissions data**
-- ⚡ Fun fact: I learn fastest by shipping a live product, not by watching tutorials
+<p>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=38BDF8&vCenter=true&width=430&lines=Building+full-stack+%2B+AI+products;Next.js+%7C+TypeScript+%7C+Supabase+%7C+Firebase;Shipping+live+products%2C+not+just+tutorials" alt="Typing SVG" />
+</p>
 
-<details>
-<summary><b>📚 Currently Learning / Reading</b></summary>
-<br/>
-- 📕 <i>Designing Data-Intensive Applications</i> (System Design)
-- 🧠 Advanced Graph Algorithms & Dynamic Programming (DSA)
-- ☁️ Scaling Next.js architectures with distributed systems
-</details>
+- 🎓 3rd-year **B.Tech EXTC** (Data Science) @ **VJTI Mumbai** ('28)
+- 🛠️ Building **full-stack & multi-agent AI apps** end to end
+- 🌱 Sharpening **DSA** and **system design fundamentals**
+- 💬 Ask me about **Next.js, Supabase, Firebase, or AI agents**
+- 📫 Reach me at **[ganeshsarode3015@gmail.com](mailto:ganeshsarode3015@gmail.com)**
+- ⚡ Fun fact: I learn fastest by **shipping real products**, not watching tutorials
 
----
+<br clear="right" />
 
-### 🔨 Featured Projects
-
-**[CET Mentor Hub](https://cet-mentor-hub.vercel.app)** — Full-stack MHT-CET guidance platform with a CAP Round college predictor covering all 13 MHT-CET categories, a Playwright-scraped PYQ bank, and 3 integrated Gemini-powered AI agents (Doubt Solver, College Counselor, Weak Topic Recommender).
-`Next.js 16` `TypeScript` `Supabase/PostgreSQL` `Clerk` `shadcn/ui` `Framer Motion` `Gemini API`
-
-**[LEO — Last-minute Execution Officer](https://leohackathon.vercel.app)** — Multi-agent AI productivity companion built for the **Vibe2Ship Hackathon** (Coding Ninjas × Google for Developers), with Gemini as primary LLM and Groq Llama 3 as fallback.
-`Next.js 14` `Gemini flash-latest` `Groq Llama 3` `Firestore` `Vercel`
-
-**[Aegis Drive](https://aegis-drive.vercel.app)** — Zero-backend, browser-native driver drowsiness detection system running entirely client-side using facial landmark geometry.
-`MediaPipe FaceMesh` `WebAssembly` `EAR/MAR Geometry` `Web Audio API`
+<p align="center">
+  <a href="https://linkedin.com/in/ganesh-sarode-1bb40136a" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" width="38" height="38" alt="LinkedIn" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/GaneshSarode" target="_blank"><img src="https://cdn.simpleicons.org/github/FFFFFF" width="38" height="38" alt="GitHub" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://x.com/ganeshX077" target="_blank"><img src="https://cdn.simpleicons.org/x/FFFFFF" width="36" height="36" alt="X" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://discord.gg/ganeshx0456" target="_blank"><img src="https://cdn.simpleicons.org/discord/5865F2" width="40" height="40" alt="Discord" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="mailto:ganeshsarode3015@gmail.com"><img src="https://cdn.simpleicons.org/gmail/EA4335" width="38" height="38" alt="Email" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://portfolio-nine-blush-79.vercel.app" target="_blank"><img src="https://cdn.simpleicons.org/vercel/FFFFFF" width="36" height="36" alt="Portfolio" /></a>
+</p>
 
 ---
 
 ### 💻 Tech Stack
 
-**Languages**
-![TypeScript](https://img.shields.io/badge/typescript-%233178C6.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-
-**Frontend**
-![Next.js](https://img.shields.io/badge/next.js-%23000000.svg?style=for-the-badge&logo=next.js&logoColor=white)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-
-**Backend & Database**
-![Node.js](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=Firebase&logoColor=black)
-![PostgreSQL](https://img.shields.io/badge/postgresql-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-
-**AI / ML**
-![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
-![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white)
-![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
-
-**Tools & Platforms**
-![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+<table>
+  <tr>
+    <td align="center" width="110">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="44" height="44" alt="TypeScript" /><br/>
+      <sub>TypeScript</sub>
+    </td>
+    <td align="center" width="110">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="44" height="44" alt="JavaScript" /><br/>
+      <sub>JavaScript</sub>
+    </td>
+    <td align="center" width="110">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="44" height="44" alt="Python" /><br/>
+      <sub>Python</sub>
+    </td>
+    <td align="center" width="110">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" width="44" height="44" alt="C++" /><br/>
+      <sub>C++</sub>
+    </td>
+    <td align="center" width="110">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="44" height="44" alt="HTML5" /><br/>
+      <sub>HTML5</sub>
+    </td>
+    <td align="center" width="110">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="44" height="44" alt="CSS3" /><br/>
+      <sub>CSS3</sub>
+    </td>
+    <td align="center" width="110">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="44" height="44" alt="React" /><br/>
+      <sub>React</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="110">
+      <img src="https://cdn.simpleicons.org/nextdotjs/FFFFFF" width="44" height="44" alt="Next.js" /><br/>
+      <sub>Next.js</sub>
+    </td>
+    <td align="center" width="110">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" width="44" height="44" alt="TailwindCSS" /><br/>
+      <sub>TailwindCSS</sub>
+    </td>
+    <td align="center" width="110">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="44" height="44" alt="Node.js" /><br/>
+      <sub>Node.js</sub>
+    </td>
+    <td align="center" width="110">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/supabase/supabase-original.svg" width="44" height="44" alt="Supabase" /><br/>
+      <sub>Supabase</sub>
+    </td>
+    <td align="center" width="110">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-original.svg" width="44" height="44" alt="Firebase" /><br/>
+      <sub>Firebase</sub>
+    </td>
+    <td align="center" width="110">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="44" height="44" alt="PostgreSQL" /><br/>
+      <sub>PostgreSQL</sub>
+    </td>
+    <td align="center" width="110">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="44" height="44" alt="Git" /><br/>
+      <sub>Git</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="110">
+      <img src="https://cdn.simpleicons.org/github/FFFFFF" width="44" height="44" alt="GitHub" /><br/>
+      <sub>GitHub</sub>
+    </td>
+    <td align="center" width="110">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubactions/githubactions-original.svg" width="44" height="44" alt="GitHub Actions" /><br/>
+      <sub>Actions</sub>
+    </td>
+    <td align="center" width="110">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tensorflow/tensorflow-original.svg" width="44" height="44" alt="TensorFlow" /><br/>
+      <sub>TensorFlow</sub>
+    </td>
+    <td align="center" width="110">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/opencv/opencv-original.svg" width="44" height="44" alt="OpenCV" /><br/>
+      <sub>OpenCV</sub>
+    </td>
+    <td align="center" width="110">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="44" height="44" alt="NumPy" /><br/>
+      <sub>NumPy</sub>
+    </td>
+    <td align="center" width="110">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" width="44" height="44" alt="Pandas" /><br/>
+      <sub>Pandas</sub>
+    </td>
+    <td align="center" width="110">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg" width="44" height="44" alt="Postman" /><br/>
+      <sub>Postman</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
-<!-- 
-### 🏆 GitHub Trophies
+### 🔨 Featured Projects
 
-<p align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=GaneshSarode&theme=darkhub&no-frame=true&no-bg=true&margin-w=15" alt="GaneshSarode's GitHub Trophies" />
-  </a>
-</p>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🎯 <a href="https://cet-mentor-hub.vercel.app">PrepForge</a> <sub>(<a href="https://github.com/GaneshSarode/PrepForge">repo</a>)</sub></h4>
+      <p>Full-stack MHT-CET guidance platform with a CAP Round college predictor across all 13 categories, a scraped PYQ bank, and 3 Gemini-powered AI agents.</p>
+      <p><code>Next.js 16</code> <code>TypeScript</code> <code>Supabase</code> <code>Clerk</code> <code>Gemini API</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🧭 <a href="https://github.com/GaneshSarode/AlgoAtlas">AlgoAtlas</a></h4>
+      <p>Personal DSA Learning OS — unifies competitive programming profiles, problem-solving tracking, and long-term pattern mastery in one command center.</p>
+      <p><code>TypeScript</code> <code>PLpgSQL</code> <code>CSS</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🌱 <a href="https://ecopulse-ai-sdg13.vercel.app">EcoPulse AI</a> <sub>(<a href="https://github.com/GaneshSarode/ecopulse-ai-sdg13">repo</a>)</sub></h4>
+      <p>Carbon Footprint Analyzer &amp; Climate Advisor aligned with UN SDG 13. Helps households and students identify hotspots and simulate reductions — 100% browser-local.</p>
+      <p><code>JavaScript</code> <code>HTML</code> <code>CSS</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>⚡ <a href="https://sih-2026-nu.vercel.app">GridWatch (SIH 2026)</a> <sub>(<a href="https://github.com/GaneshSarode/IRON_WILL">repo</a>)</sub></h4>
+      <p>Hardware + software platform for monitoring and managing renewable energy systems, built for Smart India Hackathon 2026.</p>
+      <p><code>TypeScript</code> <code>PLpgSQL</code> <code>Vercel</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🤖 <a href="https://leohackathon.vercel.app">LEO — Last-minute Execution Officer</a> <sub>(<a href="https://github.com/GaneshSarode/LEO">repo</a>)</sub></h4>
+      <p>Multi-agent AI productivity companion built for the Vibe2Ship Hackathon (Coding Ninjas × Google for Developers) with Gemini + Groq Llama 3 fallback.</p>
+      <p><code>Next.js 14</code> <code>Gemini</code> <code>Groq Llama 3</code> <code>Firestore</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🚗 <a href="https://aegis-drive.vercel.app">Aegis Drive</a> <sub>(<a href="https://github.com/GaneshSarode/Real-Time-Driver-Drowsiness-Detection">repo</a>)</sub></h4>
+      <p>Zero-backend, browser-native driver drowsiness detection running entirely client-side using facial landmark geometry.</p>
+      <p><code>MediaPipe FaceMesh</code> <code>WebAssembly</code> <code>EAR/MAR</code></p>
+    </td>
+  </tr>
+</table>
 
 ---
--->
 
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api?username=GaneshSarode&theme=dark&hide_border=true&include_all_commits=true&count_private=true" />
-  <img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=GaneshSarode&theme=dark&hide_border=true&layout=compact" />
+  <img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api?username=GaneshSarode&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=22d3ee&icon_color=ec4899&text_color=e6edf3&ring_color=facc15" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GaneshSarode&layout=compact&exclude_repo=ai-bug-triage-assistant&hide_border=true&bg_color=0d1117&title_color=22d3ee&text_color=e6edf3" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=GaneshSarode&theme=dark&hide_border=true&v=1" alt="streak stats" />
+  <img src="https://streak-stats.demolab.com/?user=GaneshSarode&hide_border=true&background=0d1117&ring=22d3ee&fire=facc15&currStreakLabel=ec4899&sideLabels=22d3ee&currStreakNum=e6edf3&sideNums=e6edf3&dates=94a3b8" alt="GitHub Streak" />
 </p>
+
+<details>
+<summary><b>⏱️ WakaTime Coding Activity</b></summary>
+<br/>
 
 <!--START_SECTION:waka-->
 ![Code Time](http://img.shields.io/badge/Code%20Time-0%20secs-blue?style=flat)
@@ -119,28 +207,18 @@ No AI Coding Activity Tracked This Week
  Last Updated on 21/12/2026 03:41:49 UTC
 <!--END_SECTION:waka-->
 
+</details>
 
 ---
 
 ### 🐍 Contribution Snake
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/GaneshSarode/GaneshSarode/output/github-contribution-grid-snake-dark.svg" alt="snake animation" />
+  <img src="https://raw.githubusercontent.com/GaneshSarode/GaneshSarode/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" />
 </p>
-
 
 ---
 
-### 🌐 Connect With Me
-
 <p align="center">
-  <a href="https://linkedin.com/in/ganesh-sarode-1bb40136a" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://github.com/GaneshSarode" target="_blank"><img src="https://img.shields.io/badge/GitHub-%23181717.svg?style=for-the-badge&logo=github&logoColor=white" /></a>
-  <a href="https://x.com/ganeshX077" target="_blank"><img src="https://img.shields.io/badge/X-black.svg?style=for-the-badge&logo=X&logoColor=white" /></a>
-  <a href="mailto:ganeshsarode3015@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://discord.gg/ganeshx0456" target="_blank"><img src="https://img.shields.io/badge/Discord-%237289DA.svg?style=for-the-badge&logo=discord&logoColor=white" /></a>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=GaneshSarode&label=Profile%20views&color=0e75b6&style=flat" alt="visitor count" />
+  <img src="https://komarev.com/ghpvc/?username=GaneshSarode&label=Profile%20views&color=ec4899&style=flat" alt="Profile views" />
 </p>
